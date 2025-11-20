@@ -1,0 +1,7 @@
+{
+  "name": "AudioScribe AI",
+  "description": "Transcribe audio files and microphone recordings into text, then analyze them with deep thinking AI models. Export to PDF instantly.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
